@@ -1,4 +1,6 @@
 Project was made using gitlab, but it was not possible to make the repository public. Because of that I had to change remote to github, because of that all the issues and merge requests were lost.
+ 
+## 16h
 
 1. **Home screen and css:** - 3h
 - get information from backend
